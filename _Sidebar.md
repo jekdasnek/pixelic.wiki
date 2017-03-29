@@ -1,5 +1,1 @@
----
-
----
-
----
+[Pixelic Wiki Home](https://github.com/)
