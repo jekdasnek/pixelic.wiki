@@ -1,1 +1,1 @@
-[Pixelic Wiki Home](https://github.com/)
+[Pixelic Wiki Home](https://github.com/jekdasnek/pixelic/wiki)
